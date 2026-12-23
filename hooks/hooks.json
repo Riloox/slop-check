@@ -1,0 +1,16 @@
+{
+  "slop-check": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"./skills/slop-check/scripts/check_slop.py\" --hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
